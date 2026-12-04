@@ -11,6 +11,7 @@ Official Android APK releases are published directly on GitHub Releases:
 
 | Version | Build | Release Date | Android APK Download |
 | :---: | :---: | :---: | :---: |
+| **v1.7.11** | `69` | 2026-12-04 | [Download FishStory-v1.7.11.apk](https://drive.google.com/file/d/1Q9kAPaXryxb-jY8U_24JmMmYTJFixBK9/view?usp=drive_link) |
 | **v1.7.10** | `68` | 2026-12-01 | [Download FishStory-v1.7.10.apk](https://drive.google.com/file/d/1UY7FJwfEull6kTEddcVhqjnOvk56V-fI/view?usp=drive_link) |
 | **v1.7.9** | `67` | 2026-12-01 | [Download FishStory-v1.7.9.apk](https://drive.google.com/file/d/19haWMIY9W1JFGmSoN-S5EIYirlc4je4l/view?usp=drive_link) |
 | **v1.5.19** | `53` | 2026-11-18 | [Download FishStory-v1.5.19.apk](https://github.com/ton-mai3722/fish_story_releases/releases/download/v1.5.19/FishStory-v1.5.19.apk) |
